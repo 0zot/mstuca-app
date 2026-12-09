@@ -1,0 +1,15 @@
+{
+  "version": "0.12.7",
+  "versionCode": 16,
+  "downloadUrl": "https://github.com/Pentrunat/mstuca-app/releases/latest/download/mstuca_app.apk",
+  "telemetryUrl": "",
+  "title": "МГТУ ГА: Помощник студента v0.12.7",
+  "releaseDate": "09.12.2026",
+  "size": "29.5 МБ",
+  "changelog": [
+    "Переход на быстрые прямые обновления через GitHub Releases (Pentrunat/mstuca-app)",
+    "Очищена безопасность APK (только стандартный HTTPS и 2 сетевых разрешения)",
+    "Повышена стабильность расписания и сохранения настроек"
+  ],
+  "urgent": false
+}
